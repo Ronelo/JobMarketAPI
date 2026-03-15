@@ -1,0 +1,683 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\controllers\\contractorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\controllers\\contractorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\controllers\\joboffercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\controllers\\joboffercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\controllers\\jobscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\controllers\\jobscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\dto\\jobofferdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\dto\\jobofferdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\dto\\jobdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\dto\\jobdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\dto\\contractordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\dto\\contractordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\models\\contractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\models\\contractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\models\\joboffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\models\\joboffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\repositories\\contractorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\repositories\\contractorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\repositories\\icontractorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\repositories\\icontractorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\repositories\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\repositories\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\repositories\\ijobofferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\repositories\\ijobofferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\repositories\\ijobrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\repositories\\ijobrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\repositories\\jobofferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\repositories\\jobofferrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\repositories\\jobrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\repositories\\jobrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\services\\icontractorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\services\\icontractorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\services\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\services\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\customersearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\customersearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi.tests\\controllers\\customercontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|solutionrelative:jobmarketapi.tests\\controllers\\customercontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi.tests\\controllers\\joboffercontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|solutionrelative:jobmarketapi.tests\\controllers\\joboffercontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi.tests\\controllers\\jobcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|solutionrelative:jobmarketapi.tests\\controllers\\jobcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi.tests\\repositories\\customerrepotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|solutionrelative:jobmarketapi.tests\\repositories\\customerrepotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi.tests\\repositories\\jobofferrepotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|solutionrelative:jobmarketapi.tests\\repositories\\jobofferrepotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi.tests\\repositories\\jobrepositorytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|solutionrelative:jobmarketapi.tests\\repositories\\jobrepositorytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi.tests\\helpers\\dbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|solutionrelative:jobmarketapi.tests\\helpers\\dbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\services\\contractorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\services\\contractorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi.tests\\jobmarketapi.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|solutionrelative:jobmarketapi.tests\\jobmarketapi.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC2890F6-5A04-4214-B686-8E171E18966A}|JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj|solutionrelative:jobmarketapi.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|c:\\users\\administrator\\documents\\jobmarketplaceapi\\jobs-marketplace-api\\jobmarketapi\\jobmarketapi\\jobmarketapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BB44A082-510A-44B5-BEF6-931750B53624}|JobMarketAPI\\JobMarketAPI.csproj|solutionrelative:jobmarketapi\\jobmarketapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "JobMarketAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T13:47:43.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Job.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Models\\Job.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Models\\Job.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Models\\Job.cs",
+              "RelativeToolTip": "JobMarketAPI\\Models\\Job.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T02:00:04.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Models\\Customer.cs",
+              "RelativeToolTip": "JobMarketAPI\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T02:05:21.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Contractor.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Models\\Contractor.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Models\\Contractor.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Models\\Contractor.cs",
+              "RelativeToolTip": "JobMarketAPI\\Models\\Contractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T02:07:10.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ContractorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\DTO\\ContractorDTO.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\DTO\\ContractorDTO.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\DTO\\ContractorDTO.cs",
+              "RelativeToolTip": "JobMarketAPI\\DTO\\ContractorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T12:42:49.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\DTO\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\DTO\\CustomerDto.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\DTO\\CustomerDto.cs",
+              "RelativeToolTip": "JobMarketAPI\\DTO\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:01:37.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JobsController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Controllers\\JobsController.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Controllers\\JobsController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Controllers\\JobsController.cs",
+              "RelativeToolTip": "JobMarketAPI\\Controllers\\JobsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:25:52.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JobOfferController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Controllers\\JobOfferController.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Controllers\\JobOfferController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Controllers\\JobOfferController.cs",
+              "RelativeToolTip": "JobMarketAPI\\Controllers\\JobOfferController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:14:55.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "JobMarketAPI\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T08:58:33.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContractorController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Controllers\\ContractorController.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Controllers\\ContractorController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Controllers\\ContractorController.cs",
+              "RelativeToolTip": "JobMarketAPI\\Controllers\\ContractorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T12:48:47.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "JobOffer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Models\\JobOffer.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Models\\JobOffer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Models\\JobOffer.cs",
+              "RelativeToolTip": "JobMarketAPI\\Models\\JobOffer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T02:37:45.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ContractorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\ContractorRepository.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Repositories\\ContractorRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\ContractorRepository.cs",
+              "RelativeToolTip": "JobMarketAPI\\Repositories\\ContractorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T07:44:46.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "JobMarketAPI\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T07:18:23.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IContractorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\IContractorRepository.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Repositories\\IContractorRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\IContractorRepository.cs",
+              "RelativeToolTip": "JobMarketAPI\\Repositories\\IContractorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T07:45:12.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JobDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\DTO\\JobDto.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\DTO\\JobDto.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\DTO\\JobDto.cs",
+              "RelativeToolTip": "JobMarketAPI\\DTO\\JobDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:49:49.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JobOfferDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\DTO\\JobOfferDto.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\DTO\\JobOfferDto.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\DTO\\JobOfferDto.cs",
+              "RelativeToolTip": "JobMarketAPI\\DTO\\JobOfferDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:12:13.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Repositories\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\ICustomerRepository.cs",
+              "RelativeToolTip": "JobMarketAPI\\Repositories\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T07:18:49.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IJobOfferRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\IJobOfferRepository.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Repositories\\IJobOfferRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\IJobOfferRepository.cs",
+              "RelativeToolTip": "JobMarketAPI\\Repositories\\IJobOfferRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:14:00.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IJobRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\IJobRepository.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Repositories\\IJobRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\IJobRepository.cs",
+              "RelativeToolTip": "JobMarketAPI\\Repositories\\IJobRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:37:21.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "JobOfferRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\JobOfferRepository.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Repositories\\JobOfferRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\JobOfferRepository.cs",
+              "RelativeToolTip": "JobMarketAPI\\Repositories\\JobOfferRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAgwCwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:13:47.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JobRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\JobRepository.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Repositories\\JobRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Repositories\\JobRepository.cs",
+              "RelativeToolTip": "JobMarketAPI\\Repositories\\JobRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:30:05.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IContractorService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Services\\IContractorService.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Services\\IContractorService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Services\\IContractorService.cs",
+              "RelativeToolTip": "JobMarketAPI\\Services\\IContractorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T07:51:18.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Services\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Services\\ICustomerService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Services\\ICustomerService.cs",
+              "RelativeToolTip": "JobMarketAPI\\Services\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:18:49.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CustomerSearchService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\CustomerSearchService.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\CustomerSearchService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\CustomerSearchService.cs",
+              "RelativeToolTip": "JobMarketAPI\\CustomerSearchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T13:46:47.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustomerControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Controllers\\CustomerControllerTests.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI.Tests\\Controllers\\CustomerControllerTests.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Controllers\\CustomerControllerTests.cs",
+              "RelativeToolTip": "JobMarketAPI.Tests\\Controllers\\CustomerControllerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:36:06.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "JobControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Controllers\\JobControllerTests.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI.Tests\\Controllers\\JobControllerTests.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Controllers\\JobControllerTests.cs",
+              "RelativeToolTip": "JobMarketAPI.Tests\\Controllers\\JobControllerTests.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAiwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:46:46.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CustomerRepoTests.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Repositories\\CustomerRepoTests.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI.Tests\\Repositories\\CustomerRepoTests.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Repositories\\CustomerRepoTests.cs",
+              "RelativeToolTip": "JobMarketAPI.Tests\\Repositories\\CustomerRepoTests.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAcwEAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:27:07.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "JobOfferRepoTests.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Repositories\\JobOfferRepoTests.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI.Tests\\Repositories\\JobOfferRepoTests.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Repositories\\JobOfferRepoTests.cs",
+              "RelativeToolTip": "JobMarketAPI.Tests\\Repositories\\JobOfferRepoTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:29:51.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "JobRepositoryTest.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Repositories\\JobRepositoryTest.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI.Tests\\Repositories\\JobRepositoryTest.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Repositories\\JobRepositoryTest.cs",
+              "RelativeToolTip": "JobMarketAPI.Tests\\Repositories\\JobRepositoryTest.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T04:45:02.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Helpers\\DbContextFactory.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI.Tests\\Helpers\\DbContextFactory.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Helpers\\DbContextFactory.cs",
+              "RelativeToolTip": "JobMarketAPI.Tests\\Helpers\\DbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:34:59.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "JobOfferControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Controllers\\JobOfferControllerTests.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI.Tests\\Controllers\\JobOfferControllerTests.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\Controllers\\JobOfferControllerTests.cs",
+              "RelativeToolTip": "JobMarketAPI.Tests\\Controllers\\JobOfferControllerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T12:02:19.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Program.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Program.cs",
+              "RelativeToolTip": "JobMarketAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:59:25.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ContractorService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Services\\ContractorService.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Services\\ContractorService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Services\\ContractorService.cs",
+              "RelativeToolTip": "JobMarketAPI\\Services\\ContractorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T07:50:03.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Services\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Services\\CustomerService.cs",
+              "RelativeToolTip": "JobMarketAPI\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T03:19:41.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "JobMarketAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T02:30:47.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "JobMarketAPI.Tests",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj",
+              "RelativeDocumentMoniker": "JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj",
+              "RelativeToolTip": "JobMarketAPI.Tests\\JobMarketAPI.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T11:32:03.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "JobMarketAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\appsettings.json",
+              "RelativeToolTip": "JobMarketAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-15T03:56:25.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "JobMarketAPI.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "JobMarketAPI.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T04:37:57.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "JobMarketAPI",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\JobMarketAPI.csproj",
+              "RelativeDocumentMoniker": "JobMarketAPI\\JobMarketAPI.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\JobMarketPlaceAPI\\jobs-marketplace-api\\JobMarketAPI\\JobMarketAPI\\JobMarketAPI.csproj",
+              "RelativeToolTip": "JobMarketAPI\\JobMarketAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T01:57:23.099Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

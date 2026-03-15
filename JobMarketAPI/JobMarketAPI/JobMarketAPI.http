@@ -1,0 +1,6 @@
+@JobMarketAPI_HostAddress = http://localhost:5038
+
+GET {{JobMarketAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

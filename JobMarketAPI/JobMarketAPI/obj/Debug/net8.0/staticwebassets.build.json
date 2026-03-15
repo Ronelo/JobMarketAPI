@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "OyPVEG9hR9Bx2tMBwy4BEYq3TsWdJpaqLRpn4MQ62bk=",
+  "Source": "JobMarketAPI",
+  "BasePath": "_content/JobMarketAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

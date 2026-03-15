@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobMarketAPI", "JobMarketAPI\JobMarketAPI.csproj", "{BB44A082-510A-44B5-BEF6-931750B53624}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobMarketAPI.Tests", "JobMarketAPI.Tests\JobMarketAPI.Tests.csproj", "{CC2890F6-5A04-4214-B686-8E171E18966A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB44A082-510A-44B5-BEF6-931750B53624}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB44A082-510A-44B5-BEF6-931750B53624}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB44A082-510A-44B5-BEF6-931750B53624}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB44A082-510A-44B5-BEF6-931750B53624}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC2890F6-5A04-4214-B686-8E171E18966A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC2890F6-5A04-4214-B686-8E171E18966A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC2890F6-5A04-4214-B686-8E171E18966A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC2890F6-5A04-4214-B686-8E171E18966A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {98C77CE4-D213-4DCF-B172-864A6BCDE539}
+	EndGlobalSection
+EndGlobal
